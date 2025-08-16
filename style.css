@@ -1,0 +1,113 @@
+.navbar-nav {
+    gap: 30px;
+}
+.button{
+    margin-left: 250px;
+   
+}
+.container1{
+    background-color: #F5FCFF;
+    height: 500px;
+  
+   
+}
+.heading{
+    color:blue ;
+    
+}
+.card{
+   background-color: #F5FCFF;
+}
+.container2{
+    background-color: #F5FCFF;
+    width: 1250px;
+}
+.container3{
+      background-color: #F5FCFF;
+    height: 450px;
+    margin-bottom: 100px;
+    
+
+}
+
+.listed{
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    gap: 40px;
+}
+.list{
+     background-color: #F5FCFF;
+    height: 600px;
+}
+.head{
+  text-align: center;
+
+     background-color: #F5FCFF;
+     height: 400px;
+
+}
+.button1{
+    text-align: center;
+}
+.body{
+    margin-top: 0px;
+}
+
+.listings{
+  justify-content: end;
+  gap: 30px;
+}
+.para{
+    margin-right: 400px;
+}
+.icons{
+    margin-left: 300px;
+   
+}
+
+@media screen and (min-width:0px) and (max-width:480px) {
+    .container3{
+        display: block;
+        flex-direction: column;
+       row-gap: 50px;
+       margin-top: 50px;
+        justify-content: center;
+    }
+
+    .listed{
+        display: block;
+        flex-direction: column;
+         background-color: #F5FCFF;
+    height: 750px;
+   
+  
+    }
+    .listings{
+        display: block;
+        flex-direction: column;
+        align-items: center;
+    }
+    .para{
+       margin-left:400px;
+    }
+    .icons{
+    
+        margin-right: 340px;
+    }
+    .container{
+         background-color: #F5FCFF;
+    height:900px;
+    margin-bottom: 400px;
+
+   
+    }
+    .head{
+        margin-top: auto;
+         background-color: #F5FCFF;
+         height: 1200px;
+
+    }
+    
+}
+
